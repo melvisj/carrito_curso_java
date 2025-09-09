@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simulador de Carrito de Compras – Cursos Online</title>
+  <meta name="description" content="Simulador JS de carrito de compras para un sitio de cursos online. Interacción por Consola, Prompt/Confirm/Alert."/>
+  <style>
+    :root{--fg:#111;--bg:#fafafa;--muted:#666;}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.45;margin:0}
+    header{padding:2rem 1rem;border-bottom:1px solid #e5e5e5;background:white}
+    main{padding:1.25rem;max-width:900px;margin:0 auto}
+    code,kbd{background:#f2f2f2;padding:.15rem .35rem;border-radius:.35rem}
+    .note{color:var(--muted)}
+    footer{padding:2rem 1rem;border-top:1px solid #e5e5e5;margin-top:2rem;color:var(--muted)}
+  </style>
+  <script defer src="./js/app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Simulador de Carrito – Cursos Online</h1>
+    <p class="note">Entrega 1 — Estructura base con lógica JS (consola, prompts y alerts).</p>
+  </header>
+  <main>
+    <h2>Idea general</h2>
+    <p>
+      Este simulador emula un carrito de compras para un sitio de <strong>cursos online</strong>. 
+      Toda la interacción se realiza por consola y cuadros de diálogo (<em>Prompt</em>, <em>Confirm</em>, <em>Alert</em>), 
+      cumpliendo con los objetivos del entregable: variables y constantes, arrays, funciones (incluyendo flecha), 
+      condicionales, ciclos, <em>nullish coalescing</em>, métodos de arrays y objetos literales.
+    </p>
+    <p>
+      Para usarlo, abre la <strong>Consola del Navegador</strong> (F12 o <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd>) 
+      y ejecuta <code>startSimulator()</code>. También puedes aceptar el inicio automático cuando cargue la página.
+      Comandos útiles: <code>listCatalog()</code>, <code>Cart.list()</code>, <code>Cart.clear()</code>.
+    </p>
+    <h3>Menú del simulador</h3>
+    <pre>
+1) Ver catálogo
+2) Buscar cursos (por palabra)
+3) Filtrar por categoría
+4) Agregar al carrito
+5) Ver carrito
+6) Eliminar del carrito
+7) Checkout (con cupón)
+0) Salir
+    </pre>
+  </main>
+  <footer>
+    <small>Simulador académico. Los datos de cursos son ficticios.</small>
+  </footer>
+  <noscript>Este simulador requiere JavaScript habilitado.</noscript>
+</body>
+</html>
